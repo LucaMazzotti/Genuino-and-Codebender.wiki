@@ -1,6 +1,6 @@
 Welcome to the Genuino-and-Codebender wiki!
 
-link to SlideShare: http://www.slideshare.net/LucaMazzotti2/genuino-and-codebender?utm_source=slideshow&utm_medium=ssemail&utm_campaign=post_upload_view_cta
+link to SlideShare: http://www.slideshare.net/LucaMazzotti2/genuino-and-codebender
 
 link to Linked-IN: https://www.linkedin.com/nhome/?trk=hb_signin
 
